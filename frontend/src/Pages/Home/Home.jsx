@@ -53,7 +53,7 @@ const Home = () => {
               marginTop: "1rem",
             }}
           >
-            sai
+            Your App Name
           </Title>
 
           <Text
